@@ -1,0 +1,38 @@
+.head{
+    color: aliceblue;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    position: absolute;
+    border-bottom: 1px solid #0b0606;
+    padding-top: .5rem;
+    padding-bottom: .5rem;
+    background-color:rgb(8, 21, 22);
+    justify-content: space-between;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+.head__logo{
+    height: 75px;
+    margin-bottom: 1rem;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+.head__logo:hover {
+    transform: scale(1.05);
+}
+.head__nav{
+    text-align: center;
+}
+.head__link{
+    font-family: 'Montserrat',sans-serif;
+    display: inline-block;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+    margin-left: 0.5rem;
+    transition: color 0.3s ease;
+}
+.head__link a:hover {
+    color: #f0a500;
+}
